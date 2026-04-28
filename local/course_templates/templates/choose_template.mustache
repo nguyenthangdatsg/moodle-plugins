@@ -1,0 +1,33 @@
+{{!
+    This file is part of Moodle - http://moodle.org/
+    Moodle is free software: you can redistribute it and/or modify
+    it under the terms of the GNU General Public License as published by
+    the Free Software Foundation, either version 3 of the License, or
+    (at your option) any later version.
+    Moodle is distributed in the hope that it will be useful,
+    but WITHOUT ANY WARRANTY without even the implied warranty of
+    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+    GNU General Public License for more details.
+    You should have received a copy of the GNU General Public License
+    along with Moodle.  If not, see <http://www.gnu.org/licenses/>.
+}}
+
+<div class="row row-cols-4 g-3">
+    {{#templates}}
+        <div class="col">
+            <div class="card">
+                <img src="{{ imageurl }}" class="card-img-top" alt="course image">
+                <div class="card-body text-center">
+                    <h5 class="card-title">{{ fullname }}</h5>
+                    <p class="card-text">{{{ summary }}}</p>
+                    <button class="btn btn-primary useastemplate" data-cid="{{ id }}">{{#str}} useastemplate, local_course_templates {{/str}}</button>
+                </div>
+            </div>
+        </div>
+    {{/templates}}
+    {{^templates}}
+        <div class="col-12 text-center">
+            <p>{{#str}} notemplatefound, local_course_templates {{/str}}</p>
+        </div>
+    {{/templates}}
+</div>

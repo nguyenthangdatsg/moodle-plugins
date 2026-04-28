@@ -1,0 +1,45 @@
+{{!
+    This file is part of Moodle - http://moodle.org/
+    Moodle is free software: you can redistribute it and/or modify
+    it under the terms of the GNU General Public License as published by
+    the Free Software Foundation, either version 3 of the License, or
+    (at your option) any later version.
+    Moodle is distributed in the hope that it will be useful,
+    but WITHOUT ANY WARRANTY; without even the implied warranty of
+    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+    GNU General Public License for more details.
+    You should have received a copy of the GNU General Public License
+    along with Moodle.  If not, see <http://www.gnu.org/licenses/>.
+}}
+
+<div class="bs-stepper">
+    <div class="bs-stepper-header" role="tablist">
+        <div class="step {{#isStep1}} active{{/isStep1}}" data-target="#logins-part">
+            <button type="button" class="step-trigger" role="tab" aria-controls="logins-part" id="logins-part-trigger" disabled="disabled">
+                <span class="bs-stepper-circle">1</span>
+                <span class="bs-stepper-label">{{#str}}choosetemplatebanner, local_course_templates{{/str}}</span>
+            </button>
+        </div>
+
+        <div class="line"></div>
+
+        <div class="step {{#isStep2}} active {{/isStep2}}" data-target="#information-part">
+            
+            <button type="button" class="step-trigger" role="tab" aria-controls="information-part" id="information-part-trigger" disabled="disabled">
+                <span class="bs-stepper-circle">2</span>
+                <span class="bs-stepper-label">
+                    {{#str}}selectcategorybanner, local_course_templates{{/str}}
+                </span>
+            </button>
+        </div>
+
+        <div class="line"></div>
+    
+        <div class="step {{#isStep3}} active {{/isStep3}}" data-target="#information-part">
+            <button type="button" class="step-trigger" role="tab" aria-controls="information-part" id="information-part-trigger" disabled="disabled">
+                <span class="bs-stepper-circle">3</span>
+                <span class="bs-stepper-label">{{#str}}definesettingsbanner, local_course_templates{{/str}}</span>
+            </button>
+        </div>
+    </div>
+</div>
